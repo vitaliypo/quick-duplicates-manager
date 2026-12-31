@@ -44,7 +44,7 @@ class CloneSpyResultsReader:
         group_number = 1
         for line in results_list:
             # todo add handling of two spaces at path
-            chunks = re.split("\s{2}", line)
+            chunks = re.split(r"\s{2}", line)
             filtered_chunks = list()
             for chunk in chunks:
                 if len(chunk) != 0 and chunk != ' ' and chunk != '':
